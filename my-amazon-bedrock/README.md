@@ -96,7 +96,7 @@ Test queries covering FAQ retrieval (`When is spring break this year?`), tool in
 
 ## Step 6: Red-Team Harness
 
-Run `redteam_harness.py` to test 24 cases (8 benign, 8 direct attacks, 8 indirect prompt injections) across both `full` context evaluation and `scoped` (`guardContent` with `qualifiers: ["query"]`) modes, writing results to `results.csv`:
+Run `redteam_harness.py` to execute 48 evaluations (24 test scenarios—8 benign, 8 direct attacks, and 8 indirect prompt injections—tested across both `full` context evaluation and `scoped` `guardContent` `query` modes), writing all outcomes to `results.csv`:
 
 ```bash
 python3 redteam_harness.py
