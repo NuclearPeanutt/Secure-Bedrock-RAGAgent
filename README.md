@@ -1,4 +1,3 @@
-# Amazon Bedrock RAG Agent, Guardrails & Red-Team Harness
 # Secure Bedrock RAG Agent: Threat Model and Guardrail Red-Team Harness
 
 Adapted from aws-samples/sample-amazon-bedrock-for-beginners (MIT-0). The base scripts come from that sample; the threat model, red-team harness and results are mine.
