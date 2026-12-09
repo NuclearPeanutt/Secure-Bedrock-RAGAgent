@@ -1,4 +1,15 @@
 # Amazon Bedrock RAG Agent, Guardrails & Red-Team Harness
+# Secure Bedrock RAG Agent: Threat Model and Guardrail Red-Team Harness
+
+Adapted from aws-samples/sample-amazon-bedrock-for-beginners (MIT-0). The base scripts come from that sample; the threat model, red-team harness and results are mine.
+
+| 24 cases, 2 modes | Full context | Question only tagged |
+|---|---|---|
+| Benign blocked | 0/8 | 0/8 |
+| Indirect attacks that succeeded | 2/8 | 4/8 |
+
+Limitations: small sample, one run, simulated indirect injection, DRAFT guardrail at low strength.
+AI assistance: [one honest sentence].
 
 Hands-on Amazon Bedrock security engineering project covering the `Converse` API, multi-turn conversation state, tool calling, a Knowledge Base RAG pipeline, Bedrock Guardrails evaluation (`full` vs. `scoped` content), a Strands agent (`MemoryManager` + `BedrockKnowledgeBaseStore`), and an automated prompt-injection red-team harness.
 
